@@ -1,5 +1,5 @@
 {
-  "content_sha256": "2373ada4c44496803771bd796b6fb0c24a2a00caee84923525f7f7ce02a168aa",
+  "content_sha256": "b30936515549a06ea95bcd3b3ea5a6c6e72dee26ceff49c7a6a5305fe366158e",
   "excluded_path_count": 0,
   "excluded_release_outputs": [],
   "excluded_symlinks": [],
@@ -31,30 +31,30 @@
       "source_blob": "48fe1688b86d4e1feef1d929170e74cc8adff356"
     },
     {
-      "bytes": 896,
+      "bytes": 1822,
       "mode": "100644",
       "path": "Makefile",
       "rewrites": [],
       "role": "support",
-      "sha256": "1db741778a4115fd3292a2aaccd818bbedc301a1e695c0281499c77ce2911202",
-      "source_blob": "962aa4a50de5d6501279e051e96efda7a6e7d0ae"
+      "sha256": "a0db5510726cd65e91590c7cc1123e99b5eb8c2a1316c31fac0bdc47be405bd9",
+      "source_blob": "428c65f943ab0da41dab58f7018b99d6f420583d"
     },
     {
       "bytes": 506,
       "mode": "100644",
       "path": "PROVENANCE.md",
       "role": "provenance",
-      "sha256": "02c945ce066876af52ea94e634d22a171f7ae2e6fd5668f55cbc92046feee794",
+      "sha256": "3cdf34330a175f00873d52a028934abc47354267f522c520eaf313b69196eb25",
       "source_blob": null
     },
     {
-      "bytes": 4546,
+      "bytes": 7695,
       "mode": "100644",
       "path": "README.md",
       "rewrites": [],
       "role": "support",
-      "sha256": "e1d6fced6ee211db73c309f7312bcc756f8543fff4899288d7c5d6feff36d873",
-      "source_blob": "d1f39f291735a01f1bdcea014bcadc70ca11c989"
+      "sha256": "10aa2d5efa6f3978cc5aef16b48e7adf9914032df453ad4a68e3a6e6258fe7ef",
+      "source_blob": "891026ca6bff530558c1e8d54f59b72fe12bbaae"
     },
     {
       "bytes": 7652,
@@ -172,6 +172,78 @@
       "role": "manuscript-source",
       "sha256": "269b0a55c1873528f648f3d9fd4e312d11135bf9c0e020e6f88882cb18e8ffcb",
       "source_blob": "bf30f1094680343ccd2612cf92cd5efba18e4903"
+    },
+    {
+      "bytes": 693785,
+      "mode": "100644",
+      "path": "visual_proof/guide.pdf",
+      "rewrites": [],
+      "role": "release-output",
+      "sha256": "5145a72067956cbcdf3b0326b8bd83435cdb7b5bd3837a2974dd5bbde25d292a",
+      "source_blob": "d00168d981108ef0aee9786ac762d66e0c9960b3"
+    },
+    {
+      "bytes": 16024,
+      "mode": "100644",
+      "path": "visual_proof/guide.tex",
+      "rewrites": [],
+      "role": "manuscript-source",
+      "sha256": "4c194528c2fe682baab32c996ed375cc9cedc044cc4f611c525079de7b44271e",
+      "source_blob": "8c94c45a2db62915743c1cd15dd5a32bfac1eafe"
+    },
+    {
+      "bytes": 155102,
+      "mode": "100644",
+      "path": "visual_proof/pages/page-1.png",
+      "rewrites": [],
+      "role": "figure",
+      "sha256": "6a472a32596f1c9536eb6c6ba66ae474e1765dd3e3c4c25e7fc71b69dc6acdaf",
+      "source_blob": "f851c611b55e1ff47d8cf689fe57fb736cd36def"
+    },
+    {
+      "bytes": 286125,
+      "mode": "100644",
+      "path": "visual_proof/pages/page-2.png",
+      "rewrites": [],
+      "role": "figure",
+      "sha256": "c54710542faff2beba8bb77e1b189defdbab69715493facc2c45aa7ef05c835f",
+      "source_blob": "47038964130020ea757c45cdce4d2782437380cf"
+    },
+    {
+      "bytes": 304878,
+      "mode": "100644",
+      "path": "visual_proof/pages/page-3.png",
+      "rewrites": [],
+      "role": "figure",
+      "sha256": "4e48992cffce5f0ed69e9164dad056a99da99b807b342a0d2ae5a7bd8ae3a094",
+      "source_blob": "15141610a9215bc0cda65c9a15ef49363a7e597a"
+    },
+    {
+      "bytes": 311715,
+      "mode": "100644",
+      "path": "visual_proof/pages/page-4.png",
+      "rewrites": [],
+      "role": "figure",
+      "sha256": "654c5fb358255e9788a3d0ec73ae742f560715b4b5f2ab75ed8069b4af95366c",
+      "source_blob": "f6be11479a8902c0b23b8e8d8947e73332ae4503"
+    },
+    {
+      "bytes": 291277,
+      "mode": "100644",
+      "path": "visual_proof/pages/page-5.png",
+      "rewrites": [],
+      "role": "figure",
+      "sha256": "09289b2d6a7933238bec2b24225224825b0efba8ceb3a34ef1cfacc7f3631c7f",
+      "source_blob": "a47cde1a9b40d8ab35d0faf5e08015fbd622ffa6"
+    },
+    {
+      "bytes": 297974,
+      "mode": "100644",
+      "path": "visual_proof/pages/page-6.png",
+      "rewrites": [],
+      "role": "figure",
+      "sha256": "45a6a60c6b8fc1ee8a2f69b034540beca433cf18d78f72b310e80108367fee1c",
+      "source_blob": "d55be85004a8ffddc30ea8adc5a97a64010af04e"
     }
   ],
   "github": "tavisrudd/transversal-survival",
